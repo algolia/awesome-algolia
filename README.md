@@ -146,6 +146,7 @@
   - [philippe-vandermoere/terraform-provider-algolia](https://github.com/philippe-vandermoere/terraform-provider-algolia)
   - [brightnetwork/terraform-provider-algolia](https://github.com/brightnetwork/terraform-provider-algolia)
   - [SectorLabs/terraform-provider-algolia](https://github.com/SectorLabs/terraform-provider-algolia)
+- [SearchTrim](https://atesensoftware.com/searchtrim/) - models what fewer Algolia search requests would change in one billing cycle, from a CSV of traffic groups or a Usage API response; files stay in the browser
 
 ## Demos
 
